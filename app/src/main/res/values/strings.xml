@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Lab4</string>
+    <string name="title">Работа с меню</string>
+    <string name="note_hint">Введите заметку</string>
+    <string name="initial_note">Зажмите это поле, чтобы открыть контекстное меню.</string>
+    <string name="sample_note">Текст добавлен через контекстное меню.</string>
+    <string name="status_initial">Через опциональное меню можно изменить цвет текста или скрыть эту строку.</string>
+    <string name="status_black_text">Выбран черный цвет текста.</string>
+    <string name="status_blue_text">Выбран синий цвет текста.</string>
+    <string name="status_cleared">Поле ввода очищено через контекстное меню.</string>
+    <string name="status_filled">В поле добавлен пример текста.</string>
+    <string name="status_enabled">Поле ввода включено.</string>
+    <string name="status_disabled">Поле ввода отключено.</string>
+    <string name="toast_enabled">Поле включено</string>
+    <string name="toast_disabled">Поле отключено</string>
+    <string name="menu_text_black">Черный текст</string>
+    <string name="menu_text_blue">Синий текст</string>
+    <string name="menu_show_status">Показывать статус</string>
+    <string name="context_menu_title">Поле ввода</string>
+    <string name="context_clear">Очистить поле</string>
+    <string name="context_fill">Вставить пример</string>
+    <string name="context_toggle_enabled">Включить / отключить поле</string>
+</resources>

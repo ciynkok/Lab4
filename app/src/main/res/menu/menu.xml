@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_text_black"
+        android:title="@string/menu_text_black"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_text_blue"
+        android:title="@string/menu_text_blue"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_show_status"
+        android:checkable="true"
+        android:checked="true"
+        android:title="@string/menu_show_status"
+        app:showAsAction="never" />
+</menu>
